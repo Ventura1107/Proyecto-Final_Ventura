@@ -1,0 +1,326 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #171717;
+    -fx-text-fill: #f4f1ea;
+}
+
+.app {
+    -fx-background-color: #171717;
+}
+
+.start-panel {
+    -fx-background-color: linear-gradient(to bottom, #171717, #202326);
+    -fx-padding: 42px;
+}
+
+.title {
+    -fx-font-size: 54px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #f6d365;
+}
+
+.subtitle {
+    -fx-font-size: 20px;
+    -fx-text-fill: #b8c7d9;
+}
+
+.character-card {
+    -fx-background-color: #23272a;
+    -fx-border-color: #3b4247;
+    -fx-border-width: 1px;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-padding: 16px;
+    -fx-alignment: center;
+    -fx-font-size: 15px;
+    -fx-line-spacing: 3px;
+}
+
+.character-card:hover {
+    -fx-background-color: #2b3135;
+    -fx-border-color: #f6d365;
+}
+
+.character-card-selected {
+    -fx-background-color: #303b3f;
+    -fx-border-color: #f6d365;
+    -fx-border-width: 2px;
+}
+
+.character-summary {
+    -fx-padding: 12px 16px;
+    -fx-background-color: #202020;
+    -fx-border-color: #3b4247;
+    -fx-border-width: 1px;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-text-fill: #dfe7e6;
+}
+
+.character-portrait {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 12, 0.25, 0, 5);
+}
+
+.character-name {
+    -fx-font-size: 21px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #f6d365;
+}
+
+.character-role {
+    -fx-font-size: 14px;
+    -fx-text-fill: #b8c7d9;
+}
+
+.character-stats {
+    -fx-font-size: 13px;
+    -fx-text-fill: #f4f1ea;
+    -fx-text-alignment: center;
+}
+
+.top-bar {
+    -fx-padding: 16px 20px;
+    -fx-background-color: linear-gradient(to right, #202326, #25211d);
+    -fx-border-color: #4a4032;
+    -fx-border-width: 0 0 1px 0;
+}
+
+.room-title {
+    -fx-font-size: 19px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #f4f1ea;
+}
+
+.pill {
+    -fx-padding: 7px 12px;
+    -fx-background-color: #31444a;
+    -fx-background-radius: 4px;
+    -fx-text-fill: #e7f4f1;
+    -fx-font-weight: 600;
+}
+
+.side-panel {
+    -fx-padding: 16px;
+    -fx-background-color: #1f2224;
+    -fx-border-color: #3a3f42;
+}
+
+.section-title {
+    -fx-font-weight: 700;
+    -fx-text-fill: #f6d365;
+}
+
+.button {
+    -fx-background-color: #34424a;
+    -fx-text-fill: #f4f1ea;
+    -fx-background-radius: 4px;
+    -fx-padding: 9px 11px;
+    -fx-font-weight: 600;
+}
+
+.smart-button {
+    -fx-background-color: #a5572a;
+    -fx-font-size: 15px;
+    -fx-padding: 12px 12px;
+}
+
+.smart-button:hover {
+    -fx-background-color: #c06a34;
+}
+
+.button:hover {
+    -fx-background-color: #43545d;
+}
+
+.button:disabled {
+    -fx-opacity: 0.38;
+}
+
+.primary-button {
+    -fx-background-color: #a5572a;
+    -fx-font-size: 16px;
+}
+
+.primary-button:hover {
+    -fx-background-color: #bd6733;
+}
+
+.board-wrap {
+    -fx-padding: 26px;
+    -fx-background-color: radial-gradient(center 50% 45%, radius 72%, #232629, #151515);
+}
+
+.board {
+    -fx-hgap: 3px;
+    -fx-vgap: 3px;
+}
+
+.cell {
+    -fx-border-color: rgba(255, 255, 255, 0.14);
+    -fx-border-width: 1px;
+    -fx-background-radius: 3px;
+    -fx-border-radius: 3px;
+    -fx-effect: innershadow(gaussian, rgba(0, 0, 0, 0.24), 6, 0.2, 0, 1);
+}
+
+.cell:hover {
+    -fx-border-color: #f6d365;
+}
+
+.cell-glyph {
+    -fx-font-size: 11px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #f4f1ea;
+    -fx-text-alignment: center;
+}
+
+.floor {
+    -fx-background-color: #303437;
+}
+
+.wall {
+    -fx-background-color: #0e0f10;
+}
+
+.door {
+    -fx-background-color: #855e38;
+}
+
+.door-opened {
+    -fx-background-color: #3f8f59;
+    -fx-border-color: #f6d365;
+    -fx-border-width: 3px;
+    -fx-effect: dropshadow(gaussian, rgba(246, 211, 101, 0.75), 16, 0.35, 0, 0);
+}
+
+.stairs {
+    -fx-background-color: #536a72;
+}
+
+.mechanism {
+    -fx-background-color: #626f3d;
+}
+
+.trap {
+    -fx-background-color: #68313a;
+}
+
+.player-cell {
+    -fx-background-color: #25788c;
+    -fx-border-color: #a4e8f3;
+    -fx-border-width: 2px;
+}
+
+.enemy-cell {
+    -fx-background-color: #843333;
+}
+
+.selected-enemy {
+    -fx-background-color: #a63b3b;
+    -fx-border-color: #f6d365;
+    -fx-border-width: 2px;
+}
+
+.reachable {
+    -fx-background-color: #3f7755;
+    -fx-border-color: #8fd19e;
+    -fx-border-width: 2px;
+}
+
+.attackable {
+    -fx-border-color: #f6d365;
+    -fx-border-width: 2px;
+}
+
+.hint {
+    -fx-text-fill: #b8c7d9;
+}
+
+.enemy-summary {
+    -fx-padding: 8px 10px;
+    -fx-background-color: #262b2d;
+    -fx-border-color: #394346;
+    -fx-border-width: 1px;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-text-fill: #f0d89b;
+}
+
+.legend-box {
+    -fx-padding: 10px 12px;
+    -fx-background-color: #1a1d1f;
+    -fx-border-color: #3b4247;
+    -fx-border-width: 1px;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+    -fx-text-fill: #dfe7e6;
+    -fx-font-size: 12px;
+}
+
+.progress-bar > .track {
+    -fx-background-color: #0d0f10;
+    -fx-border-color: #3b4247;
+    -fx-border-width: 1px;
+    -fx-background-radius: 4px;
+    -fx-border-radius: 4px;
+}
+
+.progress-bar > .bar {
+    -fx-background-radius: 4px;
+    -fx-background-insets: 1px;
+}
+
+.hp-bar {
+    -fx-accent: #45c46f;
+}
+
+.hp-bar > .bar {
+    -fx-background-color: #45c46f;
+}
+
+.shield-bar {
+    -fx-accent: #4aa3ff;
+}
+
+.shield-bar > .bar {
+    -fx-background-color: #4aa3ff;
+}
+
+.message {
+    -fx-padding: 12px 18px;
+    -fx-background-color: #262a2c;
+    -fx-text-fill: #f4f1ea;
+    -fx-border-color: #3f4649;
+    -fx-border-width: 1px 0 0 0;
+}
+
+.center-notice {
+    -fx-padding: 14px 24px;
+    -fx-background-color: rgba(63, 143, 89, 0.92);
+    -fx-border-color: #f6d365;
+    -fx-border-width: 2px;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: 900;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.55), 18, 0.3, 0, 6);
+}
+
+.label {
+    -fx-text-fill: #f4f1ea;
+}
+
+.list-view,
+.text-area,
+.combo-box {
+    -fx-control-inner-background: #151515;
+    -fx-background-color: #151515;
+    -fx-border-color: #3b3b3b;
+    -fx-text-fill: #f4f1ea;
+}
+
+.text-area .content {
+    -fx-background-color: #151515;
+}
